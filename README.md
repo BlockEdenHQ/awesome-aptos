@@ -37,3 +37,5 @@ Move is a programming language for writing safe smart contracts initially develo
 - [Hippo.space](https://hippo.space/) - Defi Aggregator for Aptos ([source code](https://github.com/hippospace)).
 
 > **We are committed to keeping this doc up-to-date with the best resources. Please give it a ⭐️ or fork it to stay in touch 🔥**
+
+- [www.lianxinshe666.com](https://www.lianxinshe666.com/) ChainNewsClub (链新社) - Chinese-language blockchain and Web3 learning platform with tutorials and guides
